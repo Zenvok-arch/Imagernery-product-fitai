@@ -7,7 +7,7 @@ Built with performance, clean UI, and conversion-focused design in mind.
 
 ## 🌐 Live Demo
 
-> Hosted on Cloudflare (add your link here)
+>  [Hosted on Cloudflare](https://fitai-ecm.pages.dev/)
 
 ---
 
